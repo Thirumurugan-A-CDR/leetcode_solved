@@ -21,7 +21,7 @@ public:
             sort(temp.begin(), temp.end());
 
             map<string, int> mp1;
-            mp1[temp] = 0; // Lookup key only; ignore mapped value during search
+            mp1[temp] = 0;
             auto it = dupli.lower_bound(mp1);
 
             if (it != dupli.end() && it->begin()->first == temp) {
