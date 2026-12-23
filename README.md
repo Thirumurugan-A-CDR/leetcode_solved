@@ -8,6 +8,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/Thirumurugan-A-CDR/leetcode_solved/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/Thirumurugan-A-CDR/leetcode_solved/tree/main/0015-3sum/) | Medium |
+| [0031-next-permutation](https://github.com/Thirumurugan-A-CDR/leetcode_solved/tree/main/0031-next-permutation/) | Medium |
 | [0037-sudoku-solver](https://github.com/Thirumurugan-A-CDR/leetcode_solved/tree/main/0037-sudoku-solver/) | Hard |
 | [0042-trapping-rain-water](https://github.com/Thirumurugan-A-CDR/leetcode_solved/tree/main/0042-trapping-rain-water/) | Hard |
 | [0048-rotate-image](https://github.com/Thirumurugan-A-CDR/leetcode_solved/tree/main/0048-rotate-image/) | Medium |
@@ -334,6 +335,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0005-longest-palindromic-substring](https://github.com/Thirumurugan-A-CDR/leetcode_solved/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0011-container-with-most-water](https://github.com/Thirumurugan-A-CDR/leetcode_solved/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/Thirumurugan-A-CDR/leetcode_solved/tree/main/0015-3sum/) | Medium |
+| [0031-next-permutation](https://github.com/Thirumurugan-A-CDR/leetcode_solved/tree/main/0031-next-permutation/) | Medium |
 | [0042-trapping-rain-water](https://github.com/Thirumurugan-A-CDR/leetcode_solved/tree/main/0042-trapping-rain-water/) | Hard |
 | [0061-rotate-list](https://github.com/Thirumurugan-A-CDR/leetcode_solved/tree/main/0061-rotate-list/) | Medium |
 | [0086-partition-list](https://github.com/Thirumurugan-A-CDR/leetcode_solved/tree/main/0086-partition-list/) | Medium |
