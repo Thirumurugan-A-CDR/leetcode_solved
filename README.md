@@ -119,6 +119,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3898-find-the-degree-of-each-vertex](https://github.com/Thirumurugan-A-CDR/leetcode_solved/tree/main/3898-find-the-degree-of-each-vertex/) | Easy |
 | [3925-concatenate-array-with-reverse](https://github.com/Thirumurugan-A-CDR/leetcode_solved/tree/main/3925-concatenate-array-with-reverse/) | Easy |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/Thirumurugan-A-CDR/leetcode_solved/tree/main/3936-minimum-swaps-to-move-zeros-to-end/) | Easy |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Thirumurugan-A-CDR/leetcode_solved/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -287,6 +288,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2574-left-and-right-sum-differences](https://github.com/Thirumurugan-A-CDR/leetcode_solved/tree/main/2574-left-and-right-sum-differences/) | Easy |
 | [3364-minimum-positive-sum-subarray](https://github.com/Thirumurugan-A-CDR/leetcode_solved/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3546-equal-sum-grid-partition-i](https://github.com/Thirumurugan-A-CDR/leetcode_solved/tree/main/3546-equal-sum-grid-partition-i/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Thirumurugan-A-CDR/leetcode_solved/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
